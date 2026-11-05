@@ -4,7 +4,7 @@ import cors from "cors";
 import conexao from "./db.js";
 
 import { tratarErro } from "./src/middlewares/tratarErro.js";
-import estudioRoutes from "./src/routes/estudioRoute.js"; 
+import estudioRoutes from "./src/routes/estudioRoutes.js"; 
 import jogoRoutes from "./src/routes/jogoRoutes.js";
 import jogadorRoutes from "./src/routes/jogadorRoutes.js";
 

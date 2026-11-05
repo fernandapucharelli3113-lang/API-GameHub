@@ -1,0 +1,22 @@
+info:
+  name: DELETE-estudios
+  type: http
+
+http:
+  method: DELETE
+  url: http://localhost:3000/estudios/1
+  body:
+    type: json
+    data: |2-
+       {
+          "id": 4,
+          "nome": "Rafaela",
+          "pais": "Brazil"
+        }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
